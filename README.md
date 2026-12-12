@@ -1,3 +1,6 @@
+<p width="30%" align="right">
+<img width="400" height="430" alt="0400cd66078352b4b9dd3fca8dea5e8e" src="C:\Users\esiriv\Downloads\picmix.com_14135209.gif" style ="mix-blend-mode: multiply;" align="right">
+
 $${\color{#AE5151}the \space \color{#AE5151}\space \color{#AE5151}\space \color{#AE5151}anger\space \color{#AE5151}\space \color{#AE5151}\space \color{##AE5151}i \space \color{#AE5151}\space \color{#AE5151}\space \color{#AE5151} bear\space \color{#AE5151}\space \color{##AE5151}\space \color{#AE5151}in\space \color{#AE5151}\space \color{#AE5151}\space \color{#AE5151}my\space \color{##AE5151}\space \color{#AE5151}\space \color{#AE5151}heart  }$$
 
 $${\color{#AE5151}{pronouns.page}}$$ 
