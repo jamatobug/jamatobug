@@ -1,6 +1,4 @@
-
-
-
+<img src="./picmix.com_14135209.gif" width="400" height="430" alt="PicMix" align="right" style="mix-blend-mode: multiply;">
 
 $${\color{#AE5151}the \space \color{#AE5151}\space \color{#AE5151}\space \color{#AE5151}anger\space \color{#AE5151}\space \color{#AE5151}\space \color{##AE5151}i \space \color{#AE5151}\space \color{#AE5151}\space \color{#AE5151} bear\space \color{#AE5151}\space \color{##AE5151}\space \color{#AE5151}in\space \color{#AE5151}\space \color{#AE5151}\space \color{#AE5151}my\space \color{##AE5151}\space \color{#AE5151}\space \color{#AE5151}heart  }$$
 
