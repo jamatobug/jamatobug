@@ -3,7 +3,7 @@
 $${\color{#AE5151}the \space \color{#AE5151}\space \color{#AE5151}\space \color{#AE5151}anger\space \color{#AE5151}\space \color{#AE5151}\space \color{##AE5151}i \space \color{#AE5151}\space \color{#AE5151}\space \color{#AE5151} bear\space \color{#AE5151}\space \color{##AE5151}\space \color{#AE5151}in\space \color{#AE5151}\space \color{#AE5151}\space \color{#AE5151}my\space \color{##AE5151}\space \color{#AE5151}\space \color{#AE5151}heart  }$$
 
 $${\color{#AE5151}{pronouns.page}}$$ 
-<a href="https://en.pronouns.page/@doopter">ꫂo(〃＾▽＾〃)o</a> </p>
+<a href="https://en.pronouns.page/@jamatobug">ꫂo(〃＾▽＾〃)o</a> </p>
 
 $${\color{#AE5151}cannot \color{#AE5151}\space \color{#AE5151}\space \color{#AE5151}be\color{#AE5151}\space \color{#AE5151}\space \color{#AE5151}tamed }$$
 
